@@ -5,7 +5,7 @@ Manages main window - mostly tkinter commands
 Fires sqlite3 requests to the database (via lesDonnes.py) to fill and save tkinter labels
 Includes a dynamic entry filter (column 0)
 
-## LesDonnees.pt
+## LesDonnees.py
 Manages sqlite3 database and pass-through requests from main interface
 
 ## fenetreSoins.py
